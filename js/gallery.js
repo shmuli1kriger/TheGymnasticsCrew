@@ -1,4 +1,3 @@
-// Vite scans the folder at build time; new numbered images are picked up automatically.
 const files = import.meta.glob('../media/gallery/*.{jpg,jpeg,png,webp}', {
   eager: true,
   query: '?url',
