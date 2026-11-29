@@ -69,7 +69,10 @@ h3 {
     color: #8b7fa4;
     font-style: italic;
 }
-
+.hefker {
+    font-size: 0.6em !important;
+    margin-top: 2rem !important;
+}
 .formContainer {
     display: flex;
     justify-content: center;
